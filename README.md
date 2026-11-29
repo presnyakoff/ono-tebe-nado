@@ -1,1 +1,1 @@
-https://github.com/tturrbbo/ono-tebe-nado-ad
+https://github.com/presnyakoff/ono-tebe-nado-ad
